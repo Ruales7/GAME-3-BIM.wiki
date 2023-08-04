@@ -1,4 +1,4 @@
-**# **Cenas e Navegação: Cenas para representar o menu, a pizzaria e o bairro das entregas. Gerencie a navegação entre elas de acordo com a progressão do jogo.
+Cenas e Navegação: Cenas para representar o menu, a pizzaria e o bairro das entregas. Gerencie a navegação entre elas de acordo com a progressão do jogo.
 
 Personagem com controlador: Este controlador vai permitir a movimentação, pulo, agachamento e outras interações necessárias.
 
@@ -22,7 +22,7 @@ Pooling: Para reutilizar objetos (como pizzas e obstáculos) em vez de criar e d
 ***
 
 
-## Deveremos usar os seguintes comandos:
+## **Deveremos usar os seguintes comandos:**
 Animation - criar animações
 
 Rigidbody2D - para poder aplicar física no personagem
