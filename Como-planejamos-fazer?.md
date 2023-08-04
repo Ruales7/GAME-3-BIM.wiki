@@ -1,4 +1,4 @@
-Cenas e Navegação: Cenas para representar o menu, a pizzaria e o bairro das entregas. Gerencie a navegação entre elas de acordo com a progressão do jogo.
+**# **Cenas e Navegação: Cenas para representar o menu, a pizzaria e o bairro das entregas. Gerencie a navegação entre elas de acordo com a progressão do jogo.
 
 Personagem com controlador: Este controlador vai permitir a movimentação, pulo, agachamento e outras interações necessárias.
 
